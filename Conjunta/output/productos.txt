@@ -1,0 +1,8 @@
+001_Margarina Girasol_500g_Comestible_30_2_
+002_Coca Cola_1lt_Comestible_10_1.35_
+003_Clorox_1lt_Limpieza_30_2_
+004_Suavitel ultra_Limpieza_15_3_
+005_Bom Bom_2g_Dulces_400_0.35_
+006_Kinder Huevo_2g_Dulces_400_1.20_
+007_PRO can_1kg_Mascotas_50_20_
+008_Premios superperro_500g_Mascotas_50_5_

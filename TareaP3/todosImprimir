@@ -1,0 +1,143 @@
+/*void imprimir(resultados t, int op) {
+    float numero;
+    string operacion;
+
+    switch (op) {
+        case 1: numero = t.suma; operacion = "suma"; 
+            break;
+        case 2: numero = t.resta; operacion = "resta"; 
+            break;
+        case 3: numero = t.multi; operacion = "multiplicacion"; 
+            break;
+    }
+
+    cout << "\n=== Resultado de " << operacion << " ===" << endl;
+
+    // Mostrar número sin fixed ni setprecision
+    cout << "Decimal: " << numero << endl;
+
+    float numeroPos = numero < 0 ? -numero : numero;
+    int parteEntera = (int)numeroPos;
+    float parteDecimal = numeroPos - parteEntera;
+
+    // Contar dígitos enteros
+    int enteros = 0;
+    if (parteEntera == 0) enteros = 1;
+    else {
+        int temp = parteEntera;
+        while (temp > 0) {
+            temp /= 10;
+            enteros++;
+        }
+    }
+
+    // Contar decimales (máx 4)
+    int decimales = 0;
+    float decAux = parteDecimal;
+    while (decAux > 0.000001 && decimales < 4) {
+        decAux *= 10;
+        decAux -= (int)decAux;
+        decimales++;
+    }
+
+    cout << "Digitos enteros: " << enteros << endl;
+    cout << "Digitos decimales: " << decimales << endl;
+
+    if (decimales > 0) {
+        int denominador = 1;
+        for (int i = 0; i < decimales; i++) denominador *= 10;
+
+        int numerador = (int)round(numero * denominador);
+        cout << "Fraccion: " << numerador << "/" << denominador << endl;
+
+        int divisor = mcd(abs(numerador), denominador);
+        if (divisor > 1) {
+            int numeradorSimple = numerador / divisor;
+            int denominadorSimple = denominador / divisor;
+            cout << "Fraccion simplificada: " << numeradorSimple << "/" << denominadorSimple << endl;
+
+            // Fracción mixta si numeradorSimple > denominadorSimple y hay residuo
+            int enteroMixto = numeradorSimple / denominadorSimple;
+            int residuo = abs(numeradorSimple) % denominadorSimple;
+            if (abs(numeradorSimple) > denominadorSimple && residuo != 0) {
+                cout << "Numero mixto: " << enteroMixto << " " << residuo << "/" << denominadorSimple << endl;
+            }
+        }
+    } else {
+        // Si no hay decimales, solo mostrar la fracción con denominador 1
+        cout << "Fraccion: " << (int)numero << "/1" << endl;
+    }
+}
+
+void imprimir(resultados t, int op) {
+    float numero;
+    string operacion;
+
+    switch (op) {
+        case 1: numero = t.suma; operacion = "suma"; break;
+        case 2: numero = t.resta; operacion = "resta"; break;
+        case 3: numero = t.multi; operacion = "multiplicacion"; break;
+    }
+
+    cout << "\n=== Resultado de " << operacion << " ===" << endl;
+    cout << "Decimal: " << numero << endl;
+
+    float numeroPos;
+    if (numero < 0)
+        numeroPos = -numero;
+    else
+        numeroPos = numero;
+
+    int parteEntera = (int)numeroPos;
+    float parteDecimal = numeroPos - parteEntera;
+
+    // Contar dígitos enteros
+    int enteros = 0;
+    if (parteEntera == 0)
+        enteros = 1;
+    else {
+        int temp = parteEntera;
+        while (temp > 0) {
+            temp /= 10;
+            enteros++;
+        }
+    }
+
+    // Detectar cuántos decimales reales hay (máximo 4)
+    int decimales = 0;
+    float decAux = parteDecimal;
+    while (decAux > 0.00001 && decimales < 4) {
+        decAux *= 10;
+        decAux -= (int)decAux;
+        decimales++;
+    }
+
+    cout << "Digitos enteros: " << enteros << endl;
+    cout << "Digitos decimales: " << decimales << endl;
+
+    if (decimales > 0) {
+        int denominador = 1;
+        for (int i = 0; i < decimales; i++) denominador *= 10;
+
+        // Multiplicar solo por 10^decimales detectados
+        int numerador = (int)round(numero * denominador);
+        cout << "Fraccion: " << numerador << "/" << denominador << endl;
+
+        int divisor = mcd(abs(numerador), denominador);
+        if (divisor > 1) {
+            int numeradorSimple = numerador / divisor;
+            int denominadorSimple = denominador / divisor;
+            cout << "Fraccion simplificada: " << numeradorSimple << "/" << denominadorSimple << endl;
+
+            int enteroMixto = numeradorSimple / denominadorSimple;
+            int residuo = abs(numeradorSimple) % denominadorSimple;
+            if (abs(numeradorSimple) > denominadorSimple && residuo != 0) {
+                cout << "Numero mixto: " << enteroMixto << " " << residuo << "/" << denominadorSimple << endl;
+            }
+        }
+    }
+    else {
+        cout << "Fraccion: " << (int)numero << "/1" << endl;
+    }
+}
+*/
